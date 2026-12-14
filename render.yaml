@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: moncommerce237
+    runtime: docker
+    plan: free
+    envVars:
+      - key: SECRET_KEY
+        generateValue: true
+      - key: DEMO_PASSWORD
+        sync: false
